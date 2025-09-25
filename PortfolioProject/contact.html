@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Portfolio - Contact</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<nav>
+  <a href="index.html">About</a>
+  <a href="projects.html">Projects</a>
+  <a href="contact.html">Contact</a>
+</nav>
+
+<header>
+  <h1>Contact Me</h1>
+  <p>I'd love to hear from you! Reach out with any questions or project inquiries.</p>
+</header>
+
+<section>
+  <form id="contactForm" class="contact-form">
+    <div class="form-group">
+      <input type="text" name="name" id="name" required placeholder=" " />
+      <label for="name">Name</label>
+    </div>
+    <div class="form-group">
+      <input type="email" name="email" id="email" required placeholder=" " />
+      <label for="email">Email</label>
+    </div>
+    <div class="form-group">
+      <textarea name="message" id="message" rows="5" required placeholder=" "></textarea>
+      <label for="message">Message</label>
+    </div>
+    <button type="submit">Send Message</button>
+  </form>
+  <p id="formMessage"></p>
+</section>
+
+<script>
+document.getElementById('contactForm').addEventListener('submit', function(e) {
+  e.preventDefault();
+  document.getElementById('formMessage').textContent = 'Thank you for contacting me!';
+  this.reset();
+});
+</script>
+</body>
+</html>

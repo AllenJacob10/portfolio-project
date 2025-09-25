@@ -1,0 +1,315 @@
+/* General styles */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #fcfcfd;
+  margin: 0;
+  padding: 0 20px 40px;
+  color: #2e3a59;
+}
+
+nav {
+  background: #3a86ff;
+  padding: 15px 30px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-bottom: 30px;
+  box-shadow: 0 4px 15px rgba(58, 134, 255, 0.4);
+}
+
+nav a {
+  color: #ffd166;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 1.2em;
+  padding: 8px 18px;
+  border-radius: 6px;
+  transition: background 0.4s ease, color 0.4s ease;
+}
+
+nav a:hover, nav a:focus {
+  background: #ff6f61;
+  color: #fcfcfd;
+  outline: none;
+}
+
+header h1 {
+  font-weight: 900;
+  font-size: 3.5em;
+  text-align: center;
+  color: #3a86ff;
+  margin-bottom: 15px;
+  text-shadow: 1px 1px 5px #a7c7ff;
+}
+
+section {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+p {
+  font-size: 1.3em;
+  line-height: 1.7;
+  margin-bottom: 30px;
+  text-align: center;
+  color: #4a5f7a;
+}
+
+article {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 24px 28px;
+  margin-bottom: 28px;
+  box-shadow: 0 10px 25px rgba(58, 134, 255, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+article:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 40px rgba(58, 134, 255, 0.25);
+}
+
+article h2 {
+  margin-top: 0;
+  color: #ff6f61;
+  font-size: 1.8em;
+}
+
+/* Contact Form Styles */
+.contact-form {
+  background: #ffffff;
+  max-width: 520px;
+  margin: 0 auto 50px auto;
+  padding: 32px 36px;
+  border-radius: 18px;
+  box-shadow: 0 8px 28px rgba(255, 111, 97, 0.3);
+}
+
+.form-group {
+  position: relative;
+  margin-bottom: 28px;
+}
+
+input[type="text"], 
+input[type="email"], 
+textarea {
+  width: 100%;
+  border: 2px solid #ffd166;
+  border-radius: 12px;
+  padding: 16px 18px 16px 18px;
+  font-size: 1.1em;
+  background: transparent;
+  color: #2e3a59;
+  transition: border-color 0.35s ease;
+  outline: none;
+  resize: none;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+textarea:focus {
+  border-color: #3a86ff;
+  box-shadow: 0 0 8px #3a86ff50;
+  color: #222f45;
+}
+
+label {
+  position: absolute;
+  left: 20px;
+  top: 16px;
+  padding: 0 6px;
+  background-color: #ffffff;
+  color: #4a5f7a;
+  font-weight: 700;
+  font-size: 1em;
+  pointer-events: none;
+  transition: all 0.3s ease;
+  border-radius: 4px;
+}
+
+input:focus + label,
+input:not(:placeholder-shown) + label,
+textarea:focus + label,
+textarea:not(:placeholder-shown) + label {
+  top: -14px;
+  left: 14px;
+  font-size: 0.85em;
+  color: #3a86ff;
+  font-weight: 900;
+}
+
+button {
+  background: #ffd166;
+  color: #3a86ff;
+  font-weight: 900;
+  font-size: 1.25em;
+  border: none;
+  padding: 16px;
+  width: 100%;
+  border-radius: 14px;
+  cursor: pointer;
+  box-shadow: 0 10px 20px #ffb347cc;
+  transition: background-color 0.4s ease, color 0.3s ease;
+  margin-top: 10px;
+}
+
+button:hover, button:focus {
+  background: #ff6f61;
+  color: #ffffff;
+  outline: none;
+  box-shadow: 0 0 18px #ff6f6155;
+}
+
+#formMessage {
+  color: #3a86ff;
+  font-weight: 800;
+  text-align: center;
+  margin-top: 22px;
+  font-size: 1.25em;
+}
+
+/* ToDo App */
+#taskInput {
+  padding: 14px;
+  width: 70%;
+  border-radius: 14px;
+  border: 2px solid #ffd166;
+  font-size: 1.2em;
+  transition: border-color 0.35s ease;
+  margin-right: 12px;
+  background: #ffffff;
+  color: #2e3a59;
+}
+
+#taskInput:focus {
+  border-color: #3a86ff;
+  box-shadow: 0 0 10px #3a86ff50;
+  outline: none;
+}
+
+#addBtn {
+  background-color: #ffd166;
+  color: #3a86ff;
+  border-radius: 14px;
+  font-weight: 900;
+  border: none;
+  cursor: pointer;
+  padding: 14px 26px;
+  box-shadow: 0 8px 18px #ffb347bb;
+  transition: background-color 0.4s ease, color 0.3s ease;
+}
+
+#addBtn:hover, #addBtn:focus {
+  background-color: #ff6f61;
+  color: #ffffff;
+  outline: none;
+  box-shadow: 0 0 18px #ff6f6155;
+}
+
+ul {
+  list-style-type: none;
+  padding-left: 0;
+  max-width: 700px;
+  margin-top: 24px;
+}
+
+li {
+  background: #ffffff;
+  padding: 14px 22px;
+  margin-bottom: 18px;
+  border-radius: 20px;
+  box-shadow: 0 8px 15px rgba(255, 111, 97, 0.3);
+  font-size: 1.25em;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: background-color 0.3s ease;
+  color: #2e3a59;
+}
+
+li.delete-animate {
+  opacity: 0;
+  transform: translateX(-120%);
+  transition: opacity 0.5s, transform 0.5s;
+}
+
+button.delete {
+  background: #ff6f61;
+  border: none;
+  color: white;
+  font-weight: 700;
+  padding: 10px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  box-shadow: 0 6px 14px #ff6455cc;
+  transition: background-color 0.3s ease;
+}
+
+button.delete:hover, button.delete:focus {
+  background-color: #cc4a44;
+  outline: none;
+}
+
+/* Product Listing */
+#categoryFilter,
+#sortSelect {
+  padding: 12px 18px;
+  margin: 12px 20px 30px 0;
+  border-radius: 14px;
+  border: 2px solid #ffd166;
+  font-size: 1.2em;
+  background: #ffffff;
+  color: #2e3a59;
+  transition: border-color 0.35s ease, background-color 0.4s ease;
+}
+
+#categoryFilter:focus,
+#sortSelect:focus {
+  border-color: #3a86ff;
+  background: #d4e4ff;
+  outline: none;
+  box-shadow: 0 0 16px #3a86ff66;
+}
+
+.product {
+  background-color: #ffffff;
+  padding: 24px;
+  border-radius: 18px;
+  box-shadow: 0 12px 28px rgba(255, 111, 97, 0.3);
+  margin-bottom: 26px;
+  font-size: 1.3em;
+  color: #ff6f61;
+  font-weight: 900;
+  transition: box-shadow 0.3s ease;
+}
+
+.product:hover {
+  box-shadow: 0 20px 50px rgba(255, 111, 97, 0.55);
+}
+
+/* Responsive */
+@media (max-width: 650px) {
+  nav {
+    flex-direction: column;
+  }
+
+  nav a {
+    padding: 15px 0;
+  }
+
+  #taskInput {
+    width: 100%;
+    margin-bottom: 15px;
+  }
+
+  #addBtn {
+    width: 100%;
+  }
+
+  #categoryFilter,
+  #sortSelect {
+    width: 100%;
+    margin-bottom: 20px;
+  }
+}

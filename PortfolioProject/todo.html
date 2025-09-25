@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>To-Do List</title>
+<style>
+  body { font-family: Arial, sans-serif; margin: 20px; max-width: 600px; }
+  input, button { padding: 8px; margin: 6px 0; }
+  ul { list-style: none; padding: 0; }
+  li { padding: 8px; background: #e0f7fa; margin-bottom: 5px; display: flex; justify-content: space-between; }
+  button.delete { background: #d32f2f; color: white; border: none; cursor: pointer; }
+</style>
+</head>
+<body>
+<h1>To-Do List</h1>
+<input type="text" id="taskInput" placeholder="Add a new task..." />
+<button id="addBtn">Add Task</button>
+<ul id="taskList"></ul>
+
+<script>
+const taskInput = document.getElementById('taskInput');
+const addBtn = document.getElementById('addBtn');
+const taskList = document.getElementById('taskList');
+
+function loadTasks() {
+  const tasks = JSON.parse(localStorage.getItem('tasks') || '[]');
+  taskList.innerHTML = '';
+  tasks.forEach((task, index) => {
+    const li = document.createElement('li');
+    li.textContent = task;
+    const delBtn = document.createElement('button');
+    delBtn.textContent = 'Delete';
+    delBtn.className = 'delete';
+    delBtn.onclick = () => {
+      tasks.splice(index, 1);
+      localStorage.setItem('tasks', JSON.stringify(tasks));
+      loadTasks();
+    };
+    li.appendChild(delBtn);
+    taskList.appendChild(li);
+  });
+}
+
+addBtn.onclick = () => {
+  const task = taskInput.value.trim();
+  if (task) {
+    const tasks = JSON.parse(localStorage.getItem('tasks') || '[]');
+    tasks.push(task);
+    localStorage.setItem('tasks', JSON.stringify(tasks));
+    taskInput.value = '';
+    loadTasks();
+  }
+};
+
+loadTasks();
+</script>
+</body>
+</html>
